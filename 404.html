@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Triple Crown of Gravel</title>
+  <meta name="robots" content="noindex">
+  <!--
+    GitHub Pages serves this file for any missing URL, at any depth, so relative
+    paths would break. This sets <base> to the site root: "/triplecrownofgravel/"
+    while the site lives at <user>.github.io/triplecrownofgravel/, or "/" once a
+    custom domain is attached.
+  -->
+  <script>
+    (function () {
+      var repo = "/triplecrownofgravel/";
+      var root = location.pathname.indexOf(repo) === 0 ? repo : "/";
+      document.write('<base href="' + root + '">');
+    })();
+  </script>
+  <link rel="icon" href="assets/img/logo/favicon-32.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== SHARED: header (keep in sync across all pages) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./"><img src="assets/img/logo/tcog-logo.png" alt="Triple Crown of Gravel – Gravel Fondo Series" width="341" height="83"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="about/">The Series</a></li>
+          <li><a href="cowichan-crusher/">Cowichan Crusher</a></li>
+          <li><a href="kettlemettle/">Kettle Mettle</a></li>
+          <li><a href="sea2sky/">Sea2Sky</a></li>
+          <li><a href="faqs-info/">FAQ</a></li>
+          <li><a href="contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- ===== /SHARED: header ===== -->
+
+  <main id="main">
+    <section class="section not-found">
+      <div class="container">
+        <p class="big" aria-hidden="true">404</p>
+        <h1>Wrong turn on the gravel</h1>
+        <p style="margin-top: 1rem; color: var(--muted);">The page you’re looking for doesn’t exist or has moved.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="./">Back to home <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="./#events">See the events</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© <span id="year">2026</span> Tri 1 Events Ltd</span>
+        <a href="mailto:info@triplecrownofgravel.ca">info@triplecrownofgravel.ca</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

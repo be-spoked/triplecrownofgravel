@@ -1,127 +1,174 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Coming Soon</title>
-  <meta name="description" content="Something new is on the way. Check back soon.">
-  <style>
-    :root {
-      --bg: #0f1115;
-      --text: #f2f2f0;
-      --muted: #9a9ca3;
-      --accent: #e8b44c;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html, body { height: 100%; }
-
-    body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      padding: 2rem;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(232, 180, 76, 0.12), transparent 45%),
-        radial-gradient(circle at 80% 85%, rgba(120, 140, 255, 0.10), transparent 45%),
-        var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      text-align: center;
-    }
-
-    main {
-      max-width: 36rem;
-      animation: fadeIn 1s ease-out both;
-    }
-
-    .badge {
-      display: inline-block;
-      margin-bottom: 1.5rem;
-      padding: 0.35rem 0.9rem;
-      border: 1px solid rgba(232, 180, 76, 0.4);
-      border-radius: 999px;
-      color: var(--accent);
-      font-size: 0.8rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      font-size: clamp(2.5rem, 8vw, 4.5rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
-      margin-bottom: 1rem;
-    }
-
-    h1 span { color: var(--accent); }
-
-    p {
-      color: var(--muted);
-      font-size: 1.1rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .dots {
-      display: flex;
-      justify-content: center;
-      gap: 0.6rem;
-    }
-
-    .dots span {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--accent);
-      animation: pulse 1.4s ease-in-out infinite;
-    }
-
-    .dots span:nth-child(2) { animation-delay: 0.2s; }
-    .dots span:nth-child(3) { animation-delay: 0.4s; }
-
-    footer {
-      position: fixed;
-      bottom: 1.25rem;
-      left: 0;
-      right: 0;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 0.25; transform: scale(0.85); }
-      50%      { opacity: 1;    transform: scale(1); }
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(12px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      main, .dots span { animation: none; }
-      .dots span { opacity: 0.8; }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Triple Crown of Gravel | BC's Premier Gravel Fondo Series</title>
+  <meta name="description" content="The Triple Crown of Gravel is a 3 race Gravel Fondo Series that showcases the best gravel riding in BC: Cowichan Crusher, Kettle Mettle and Sea2Sky.">
+  <link rel="icon" href="assets/img/logo/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/logo/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <main>
-    <div class="badge">Under construction</div>
-    <h1>Coming <span>Soon</span></h1>
-    <p>Something new is on the way. I'm putting the finishing touches on this site, so check back soon.</p>
-    <div class="dots" aria-hidden="true">
-      <span></span><span></span><span></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== SHARED: header (keep in sync across all pages) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./"><img src="assets/img/logo/tcog-logo.png" alt="Triple Crown of Gravel – Gravel Fondo Series" width="341" height="83"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="./" aria-current="page">Home</a></li>
+          <li><a href="about/">The Series</a></li>
+          <li><a href="cowichan-crusher/">Cowichan Crusher</a></li>
+          <li><a href="kettlemettle/">Kettle Mettle</a></li>
+          <li><a href="sea2sky/">Sea2Sky</a></li>
+          <li><a href="faqs-info/">FAQ</a></li>
+          <li><a href="contact/">Contact</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
+  <!-- ===== /SHARED: header ===== -->
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/img/events/cowichan-crusher-hero.jpg" alt="Riders in the Medio Fondo on a forested gravel road at the Cowichan Crusher" width="2048" height="1279" fetchpriority="high">
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="eyebrow">Showcasing the Best Gravel in BC</p>
+          <h1>The Triple Crown of <span>Gravel</span></h1>
+          <p>BC’s Premier Gravel Fondo Series. It is a 3 race Gravel Fondo Series that showcases the best Gravel Riding in BC.</p>
+          <div class="btn-row on-dark">
+            <a class="btn btn-primary" href="#events">See the 2027 events <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="about/">About the series</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SHARED: event cards ===== -->
+    <section class="section" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">2027 Series</p>
+          <h2 id="events-title">The Events</h2>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="assets/img/events/cowichan-crusher-card.jpg" alt="Two riders on orange gravel bikes on a forest trail at the Cowichan Crusher" width="1024" height="958" loading="lazy">
+              <span class="event-card-num">Race 1</span>
+            </div>
+            <div class="event-card-body">
+              <p class="event-card-date">May 16th, 2027</p>
+              <h3><a href="cowichan-crusher/">Cowichan Crusher</a></h3>
+              <p class="event-card-place">Gravel Fondo · Lake Cowichan, BC</p>
+              <span class="event-card-more">Learn more <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="assets/img/events/kettle-mettle-card.jpg" alt="Smiling riders on a shaded stretch of the Kettle Valley Rail Trail" width="683" height="1024" loading="lazy">
+              <span class="event-card-num">Race 2</span>
+            </div>
+            <div class="event-card-body">
+              <p class="event-card-date">June 20th, 2027</p>
+              <h3><a href="kettlemettle/">Kettle Mettle</a></h3>
+              <p class="event-card-place">Gravel Fondo · Princeton, BC</p>
+              <span class="event-card-more">Learn more <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="assets/img/events/sea2sky-card.jpg" alt="Two riders climbing a gravel forest road near Squamish" width="683" height="1024" loading="lazy">
+              <span class="event-card-num">Race 3</span>
+            </div>
+            <div class="event-card-body">
+              <p class="event-card-date">Sep 26th, 2027</p>
+              <h3><a href="sea2sky/">Sea2Sky</a></h3>
+              <p class="event-card-place">Gravel Fondo · Squamish, BC</p>
+              <span class="event-card-more">Learn more <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /SHARED: event cards ===== -->
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="split">
+          <div class="prose">
+            <p class="eyebrow">Our story</p>
+            <h2>How it started?</h2>
+            <p>Back in 2013 we were researching cycling events and came upon gravel bike events at the time commonly referred to as Gravel Grinders taking place in the US. Upon research we found an event in Washington State and went down with a few riding buddies and did it. Back then we were on cyclecross bikes with skinny tires and rim brakes and not great gearing. Nevertheless the event was super fun despite challenging weather conditions. We were hooked on this new type of racing!</p>
+            <p>So now we had to find a place to put on one in BC. The iconic KVR Trail from Penticton to Kelowna seemed the logical best place to start. Thus the first event in the series The KETTLE METTLE DIRTY FONDO was started in 2014.</p>
+          </div>
+          <aside class="callout prose">
+            <h3>What type of Bike is Appropriate for Gravel?</h3>
+            <p>The most common bike at the event these days are Gravel or Cyclo-Cross bikes. There are some who participate with some road bikes and mtn bikes, hybrids or touring bikes. Just so you know suspension mtn bikes are not really needed for the event. However much wider tires with less air (compared to road bikes) do make the ride much more comfortable and offer more traction and of course Disc brakes sure do help on the descents.</p>
+            <p><a href="faqs-info/#bike-type">More bike info on the FAQ page →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container">
+        <figure class="quote">
+          <blockquote>
+            <p>The Triple Crown of Gravel was the highlight of our summer. We loved the locations and the racing and met so many wonderful people. The TRI 1 events team was great and the courses were beautiful, such a great way to see BC and its extraordinary scenery. The format of the races is wonderful and accessible to every level of rider. We look forward to seeing you next year.</p>
+          </blockquote>
+          <figcaption>Tom Bassett, Ketchum, Idaho USA</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
-  <footer>&copy; <span id="year">2026</span> &middot; All rights reserved</footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <!-- ===== SHARED: footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo/tcog-logo.png" alt="Triple Crown of Gravel" width="341" height="83" loading="lazy">
+          <p>Showcasing the Best Gravel in BC.</p>
+          <p><a href="mailto:info@triplecrownofgravel.ca">info@triplecrownofgravel.ca</a></p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul class="footer-links">
+            <li><a href="about/">The Series</a></li>
+            <li><a href="cowichan-crusher/">Cowichan Crusher</a></li>
+            <li><a href="kettlemettle/">Kettle Mettle</a></li>
+            <li><a href="sea2sky/">Sea2Sky</a></li>
+            <li><a href="faqs-info/">FAQ’s / Info</a></li>
+            <li><a href="contact/">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Event websites</h2>
+          <div class="footer-events">
+            <a href="https://cowichancrusher.com/"><img src="assets/img/logo/cowichan-crusher-logo.png" alt="Cowichan Crusher website" width="800" height="600" loading="lazy"></a>
+            <a href="https://www.kettlemettle.ca/"><img src="assets/img/logo/kettle-mettle-logo.png" alt="Kettle Mettle website" width="216" height="216" loading="lazy"></a>
+            <a href="https://sea2skyfondo.com/"><img src="assets/img/logo/sea2sky-logo.png" alt="Sea2Sky Gravel Fondo website" width="890" height="887" loading="lazy"></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Tri 1 Events Ltd</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== /SHARED: footer ===== -->
 </body>
 </html>
